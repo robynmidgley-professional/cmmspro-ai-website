@@ -1,7 +1,7 @@
 ---
 type: PricingPlan
 title: Subscription plans
-description: CMMSPro.AI subscription tiers, with a free 7-day trial.
+description: CMMSPro.AI subscription tiers; Co-Pilot monthly has a free 7-day trial.
 resource: https://www.cmmspro.ai
 tags: [pricing, subscription, plans, trial]
 timestamp: 2026-08-08T00:00:00Z
@@ -19,7 +19,7 @@ Catalyst and Legacy members receive full, accredited CMMS training — saving th
 
 # Getting started
 
-Therapists can start a free 7-day trial at https://www.cmmspro.ai
+Therapists can start a free 7-day trial of Co-Pilot ($9.99/month) at https://www.cmmspro.ai. Co-Pilot yearly, Catalyst and Legacy Member are paid upfront, with no trial.
 
 To talk through the tool and the CMMS technique first, therapists can book a CMMS discovery call at https://forms-robynmidgley.vercel.app/book
 
